@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AsyncoCraft — Vanilla Survival</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="progress-bar"></div>
+    <div class="custom-cursor" id="cursor-big"></div>
+
+    <div class="loader">
+        <div class="loader-line"></div>
+        <div class="loader-text">INITIALIZING SITE...</div>
+        <div class="curtain curtain-left"></div>
+        <div class="curtain curtain-right"></div>
+    </div>
+
+    <div class="main-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-top">
+                <div class="logo">ASYNCO<br>CRAFT</div>
+                <div class="status-indicator">
+                    <span class="dot"></span> 
+                    <span class="ping-text">:: CHECKING...</span>
+                </div>
+            </div>
+
+            <div class="sidebar-tech">
+                <div class="tech-row">
+                    <span class="tech-label">TPS</span>
+                    <span class="tech-value" id="tps-val">20.0</span>
+                </div>
+                <div class="tech-row">
+                    <span class="tech-label">UPTIME</span>
+                    <span class="tech-value">99.9%</span>
+                </div>
+                <div class="tech-row">
+                    <span class="tech-label">REGION</span>
+                    <span class="tech-value">EU/RU</span>
+                </div>
+            </div>
+
+            <div class="sidebar-middle">
+                <div class="section-number" id="current-section">01</div>
+                <div class="section-name" id="section-name">INTRO</div>
+            </div>
+
+            <div class="sidebar-coords">
+                <div>X: <span id="coord-x">124</span></div>
+                <div>Y: <span id="coord-y">64</span></div>
+                <div>Z: <span id="coord-z">-402</span></div>
+            </div>
+
+            <div class="sidebar-bottom">
+                <a href="https://t.me/AsyncoCraft" target="_blank" class="tg-banner">
+                    <i class="fab fa-telegram-plane"></i>
+                    <span>TELEGRAM CHANNEL</span>
+                </a>
+                
+                <button class="copy-btn" id="copy-btn">
+                    <span>COPY IP</span>
+                </button>
+            </div>
+        </aside>
+
+        <main class="content-stream">
+            <section class="stream-section" data-index="01" data-name="INTRO">
+                <h1 class="giant-text reveal">VANILLA<br>SURVIVAL<br>EXPERIENCE</h1>
+                <div class="hero-image-block reveal">
+                    <img src="https://i.imgur.com/RzMFpAc.jpeg" alt="Minecraft World">
+                </div>
+                <p class="lead-text reveal">
+                    Мы вернули Майнкрафту его душу. <br>
+                    Без приватов и без доната. <br>
+                    Только ты и бесконечный мир.
+                </p>
+            </section>
+
+            <section class="stream-section" data-index="02" data-name="FEATURES">
+                <div class="divider"></div>
+                
+                <div class="feature-row reveal">
+                    <div class="f-number">/ A</div>
+                    <div class="f-title">SimpleVoiceChat</div>
+                    <div class="f-desc">3D-голосовой чат. Шепчи, кричи, пой.</div>
+                </div>
+
+                <div class="feature-row reveal">
+                    <div class="f-number">/ B</div>
+                    <div class="f-title">No Privates</div>
+                    <div class="f-desc">CoreProtect защищает твои сундуки.</div>
+                </div>
+
+                <div class="feature-row reveal">
+                    <div class="f-number">/ C</div>
+                    <div class="f-title">Performance</div>
+                    <div class="f-desc">Стабильный и комфортный геймплей</div>
+                </div>
+                
+                <div class="divider"></div>
+            </section>
+
+            <section class="stream-section" data-index="03" data-name="CODEX">
+                <h2 class="section-header reveal">ПРАВИЛА</h2>
+                
+                <ul class="rules-list">
+                    <li class="reveal"><span>I.</span> <p>Никакого гриферства. Мы уважаем чужой труд.</p></li>
+                    <li class="reveal"><span>II.</span> <p>Запрещены любые виды читов.</p></li>
+                    <li class="reveal"><span>III.</span> <p>Токсичность не приветствуется.</p></li>
+                </ul>
+
+                <div class="join-box reveal">
+                    <div class="join-text">ГОТОВ НАЧАТЬ?</div>
+                    <div class="join-ip">ASYNCO.RU</div>
+                    <div class="join-sub">Версия 1.21.10 • Java Edition</div>
+                </div>
+
+                <footer class="stream-footer">
+                    <p class="legal-text">
+                        Not an official Minecraft product. We are in no way affiliated with or endorsed by Mojang Synergies AB, Microsoft Corporation or other rightsholders.
+                    </p>
+                    <span class="copyright">© 2025 Asynco</span>
+                </footer>
+            </section>
+        </main>
+    </div>
+
+    <div class="to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
